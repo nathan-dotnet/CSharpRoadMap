@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("iwanttoenhancemypackingcsharpskill")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7569fff21e3e0518a825b4242388f954bad70c2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("iwanttoenhancemypackingcsharpskill")]
 [assembly: System.Reflection.AssemblyTitleAttribute("iwanttoenhancemypackingcsharpskill")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
