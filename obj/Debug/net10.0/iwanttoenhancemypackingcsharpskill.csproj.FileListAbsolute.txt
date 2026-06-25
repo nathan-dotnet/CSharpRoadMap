@@ -1,0 +1,14 @@
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\bin\Debug\net10.0\iwanttoenhancemypackingcsharpskill.exe
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\bin\Debug\net10.0\iwanttoenhancemypackingcsharpskill.deps.json
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\bin\Debug\net10.0\iwanttoenhancemypackingcsharpskill.runtimeconfig.json
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\bin\Debug\net10.0\iwanttoenhancemypackingcsharpskill.dll
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\bin\Debug\net10.0\iwanttoenhancemypackingcsharpskill.pdb
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\iwanttoenhancemypackingcsharpskill.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\iwanttoenhancemypackingcsharpskill.AssemblyInfoInputs.cache
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\iwanttoenhancemypackingcsharpskill.AssemblyInfo.cs
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\iwanttoenhancemypackingcsharpskill.csproj.CoreCompileInputs.cache
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\iwanttoenhancemypackingcsharpskill.dll
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\refint\iwanttoenhancemypackingcsharpskill.dll
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\iwanttoenhancemypackingcsharpskill.pdb
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\iwanttoenhancemypackingcsharpskill.genruntimeconfig.cache
+C:\Users\nathaniel-lucero\Desktop\practice\iwanttoenhancemypackingcsharpskill\obj\Debug\net10.0\ref\iwanttoenhancemypackingcsharpskill.dll
